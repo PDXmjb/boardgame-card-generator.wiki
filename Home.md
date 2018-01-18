@@ -6,3 +6,5 @@ These cards will have the ability to have content in each of nine different loca
 
 Here is an example of a card rendered thus, for a board game project I'm currently working on:
 ![Knight](https://i.imgur.com/aiumN2A.png)
+
+This project is geared towards designers who need to make quick and easy tweaks to their custom cards. A primary use case is playtesting, during which point you may need to change values on one or more cards for balancing purposes.
